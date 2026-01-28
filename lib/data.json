@@ -1,0 +1,40 @@
+{
+    "services": [
+        {
+            "id": "1",
+            "title": "Emergency Repair",
+            "description": "24/7 rapid response for leaks, bursts, and flooding.",
+            "icon": "repair",
+            "createdAt": "2026-01-28T00:00:00.000Z"
+        },
+        {
+            "id": "2",
+            "title": "Drain Cleaning",
+            "description": "Professional clearing of clogged drains and sewer lines.",
+            "icon": "drain",
+            "createdAt": "2026-01-28T00:00:00.000Z"
+        },
+        {
+            "id": "3",
+            "title": "Fixture Installation",
+            "description": "Expert installation of sinks, toilets, showers, and faucets.",
+            "icon": "install",
+            "createdAt": "2026-01-28T00:00:00.000Z"
+        },
+        {
+            "id": "4",
+            "title": "Water Heater Service",
+            "description": "Repair and replacement of tank and tankless water heaters.",
+            "icon": "shower",
+            "createdAt": "2026-01-28T00:00:00.000Z"
+        }
+    ],
+    "feeds": [
+        {
+            "id": "1",
+            "content": "emergencyfixplumbing.com is a free service to assist homeowners in connecting with local service providers. All contractors/providers are independent and this site does not warrant or guarantee any work performed. It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary license and insurance required for the work being performed. All persons depicted in a photo or video are actors or models and not contractors listed on this site.",
+            "type": "Please note that",
+            "createdAt": "2026-01-28T00:00:00.000Z"
+        }
+    ]
+}
